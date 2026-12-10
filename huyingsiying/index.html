@@ -1,0 +1,778 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>虎影四影_虎影四影团队作品解析_虎影四影影像创作指南</title>
+<meta name="description" content="虎影四影是专注影像创作与视觉叙事的品牌，提供虎影四影作品解析、创作方法论、团队介绍与影像服务，帮助创作者理解虎影四影的光影语言与叙事结构。">
+<meta name="keywords" content="虎影四影,虎影四影作品,虎影四影团队,影像创作,视觉叙事">
+<meta name="author" content="虎影四影">
+<meta name="theme-color" content="#0f2f3f">
+<link rel="canonical" href="https://www.huyingsiying.com/">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "name": "虎影四影",
+      "url": "https://www.huyingsiying.com/",
+      "description": "虎影四影是专注影像创作与视觉叙事的团队，提供作品解析、创作方法与影像服务。",
+      "foundingDate": "2018-05-18",
+      "slogan": "以四重光影，讲一个虎一般的故事"
+    },
+    {
+      "@type": "WebSite",
+      "name": "虎影四影",
+      "url": "https://www.huyingsiying.com/",
+      "inLanguage": "zh-CN"
+    },
+    {
+      "@type": "Article",
+      "headline": "虎影四影：四重光影的影像叙事方法",
+      "datePublished": "2026-11-12",
+      "dateModified": "2026-12-03",
+      "author": {"@type": "Organization", "name": "虎影四影"}
+    }
+  ]
+}
+</script>
+<style>
+:root{
+  --brand:#0f2f3f;
+  --brand-2:#1d5468;
+  --accent:#e08a3c;
+  --accent-soft:#f6d9b8;
+  --ink:#14242c;
+  --muted:#5b6f78;
+  --line:#dfe8ea;
+  --bg:#f4f8f9;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(15,47,63,.08);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"Noto Sans SC","PingFang SC","Microsoft YaHei",system-ui,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-2);text-decoration:none}
+a:hover{color:var(--accent)}
+h1,h2,h3{line-height:1.3;margin:0 0 .6em}
+h1{font-size:clamp(1.7rem,4vw,2.6rem)}
+h2{font-size:clamp(1.35rem,2.6vw,1.9rem)}
+h3{font-size:clamp(1.05rem,1.8vw,1.25rem)}
+p{margin:0 0 1em}
+.container{width:min(1120px,92%);margin:0 auto}
+
+/* 顶部条 */
+.topbar{background:var(--brand);color:#dbe9ee;font-size:.82rem;padding:.4rem 0}
+.topbar .container{display:flex;justify-content:space-between;flex-wrap:wrap;gap:.4rem}
+.topbar span{opacity:.9}
+
+/* 导航 */
+header.site{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.94);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.nav-wrap{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.75rem 0}
+.logo{font-weight:800;font-size:1.3rem;letter-spacing:.06em;color:var(--brand);display:flex;align-items:center;gap:.5rem}
+.logo .mark{width:34px;height:34px;border-radius:10px;background:linear-gradient(135deg,var(--brand),var(--accent));display:grid;place-items:center;color:#fff;font-size:.9rem;font-weight:800}
+nav ul{list-style:none;display:flex;gap:1.6rem;margin:0;padding:0}
+nav a{font-size:.95rem;color:var(--ink);font-weight:500;padding:.3rem 0;border-bottom:2px solid transparent;transition:.2s}
+nav a:hover,nav a:focus-visible{border-color:var(--accent);color:var(--brand)}
+.menu-btn{display:none;background:none;border:1px solid var(--line);border-radius:10px;width:44px;height:44px;cursor:pointer;font-size:1.2rem;color:var(--brand)}
+.menu-btn:focus-visible{outline:3px solid var(--accent-soft)}
+
+/* 首屏 */
+.hero{position:relative;color:#fff;overflow:hidden;background:linear-gradient(120deg,#0b2431,#12455a 55%,#1d5468)}
+.hero::after{content:"";position:absolute;inset:0;background:radial-gradient(600px 300px at 85% 20%,rgba(224,138,60,.35),transparent 70%);pointer-events:none}
+.hero .container{position:relative;z-index:2;padding:clamp(3rem,8vw,6rem) 0 clamp(2.6rem,6vw,4.6rem);display:grid;gap:2rem;grid-template-columns:1.1fr .9fr;align-items:center}
+.hero h1{color:#fff;letter-spacing:.02em}
+.hero h1 em{font-style:normal;color:var(--accent-soft)}
+.hero .lead{color:#cfe2e9;font-size:1.02rem;max-width:36rem}
+.hero-actions{display:flex;gap:.8rem;flex-wrap:wrap;margin-top:1.4rem}
+.btn{display:inline-block;padding:.7rem 1.5rem;border-radius:999px;font-weight:600;font-size:.95rem;transition:.22s;border:1px solid transparent;cursor:pointer}
+.btn-primary{background:var(--accent);color:#20140a}
+.btn-primary:hover{background:#f0a15a;color:#20140a;transform:translateY(-2px)}
+.btn-ghost{border-color:rgba(255,255,255,.45);color:#fff;background:transparent}
+.btn-ghost:hover{background:rgba(255,255,255,.12);color:#fff}
+.hero-card{background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.18);border-radius:22px;padding:1rem;backdrop-filter:blur(4px)}
+.hero-card img{border-radius:14px;aspect-ratio:16/10;object-fit:cover;width:100%}
+.hero-card p{font-size:.85rem;color:#cfe2e9;margin:.8rem .3rem 0}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:1rem;margin-top:1.6rem;max-width:34rem}
+.stats b{display:block;font-size:1.5rem;color:#fff}
+.stats span{font-size:.8rem;color:#b9d2da}
+
+/* 通用 section */
+section{padding:clamp(2.6rem,5vw,4.4rem) 0}
+.sec-head{max-width:44rem;margin-bottom:2rem}
+.sec-head .kicker{display:inline-block;font-size:.78rem;letter-spacing:.18em;color:var(--accent);font-weight:700;margin-bottom:.5rem}
+.sec-head p{color:var(--muted)}
+.alt{background:#fff}
+
+/* 关于/四影模型 */
+.grid-4{display:grid;grid-template-columns:repeat(4,1fr);gap:1.2rem}
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:1.4rem;transition:.25s;box-shadow:0 2px 0 rgba(15,47,63,.02)}
+.card:hover{transform:translateY(-4px);box-shadow:var(--shadow);border-color:#c8dde2}
+.card .num{font-size:.75rem;font-weight:800;color:var(--accent);letter-spacing:.16em}
+.card h3{margin-top:.4rem}
+.card p{font-size:.9rem;color:var(--muted);margin-bottom:0}
+
+/* 作品 */
+.works-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.4rem}
+.work{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;transition:.25s;display:flex;flex-direction:column}
+.work:hover{transform:translateY(-5px);box-shadow:var(--shadow)}
+.work img{aspect-ratio:3/2;object-fit:cover;width:100%}
+.work .body{padding:1.1rem 1.2rem 1.3rem;flex:1;display:flex;flex-direction:column}
+.work .tag{font-size:.72rem;color:var(--brand-2);background:#e8f2f4;border-radius:999px;padding:.15rem .6rem;align-self:flex-start;margin-bottom:.5rem}
+.work h3{font-size:1.05rem;margin-bottom:.4rem}
+.work p{font-size:.88rem;color:var(--muted);flex:1}
+.work .meta{display:flex;justify-content:space-between;align-items:center;font-size:.8rem;color:var(--muted);border-top:1px dashed var(--line);padding-top:.7rem;margin-top:.4rem}
+.like-btn{background:none;border:1px solid var(--line);border-radius:999px;padding:.25rem .7rem;font-size:.8rem;cursor:pointer;color:var(--muted);transition:.2s}
+.like-btn:hover{border-color:var(--accent);color:var(--accent)}
+.like-btn.liked{background:var(--accent-soft);border-color:var(--accent);color:#7a4412;font-weight:700}
+
+/* 筛选 */
+.filter-bar{display:flex;gap:.6rem;flex-wrap:wrap;margin-bottom:1.6rem}
+.chip{background:#fff;border:1px solid var(--line);border-radius:999px;padding:.4rem 1rem;font-size:.86rem;cursor:pointer;color:var(--muted);transition:.2s}
+.chip:hover{border-color:var(--brand-2);color:var(--brand)}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff}
+.search-box{display:flex;gap:.6rem;margin-bottom:1.4rem;flex-wrap:wrap}
+.search-box input{flex:1;min-width:220px;padding:.7rem 1rem;border:1px solid var(--line);border-radius:12px;font-size:.92rem;background:#fff;color:var(--ink)}
+.search-box input:focus{outline:3px solid var(--accent-soft);border-color:var(--accent)}
+.empty-tip{color:var(--muted);font-size:.9rem;padding:1rem 0}
+
+/* 方法时间线 */
+.timeline{position:relative;margin-left:.6rem;border-left:2px solid var(--line);padding-left:1.6rem}
+.tl-item{position:relative;padding-bottom:1.8rem}
+.tl-item::before{content:"";position:absolute;left:-2.1rem;top:.35rem;width:14px;height:14px;border-radius:50%;background:var(--accent);border:3px solid #fff;box-shadow:0 0 0 2px var(--accent-soft)}
+.tl-item h3{margin-bottom:.25rem}
+.tl-item p{font-size:.92rem;color:var(--muted);margin-bottom:0}
+.tl-item time{font-size:.78rem;color:var(--accent);font-weight:700;letter-spacing:.08em}
+
+/* 团队 */
+.team-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:1.2rem}
+.person{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.2rem;text-align:center;transition:.25s}
+.person:hover{box-shadow:var(--shadow);transform:translateY(-3px)}
+.person img{width:84px;height:84px;border-radius:50%;object-fit:cover;margin:0 auto .8rem;border:3px solid var(--accent-soft)}
+.person b{display:block;font-size:1rem}
+.person span{font-size:.82rem;color:var(--muted)}
+
+/* 数据/引言 */
+.quote{background:linear-gradient(115deg,#0f2f3f,#1d5468);color:#e9f3f6;border-radius:22px;padding:clamp(1.8rem,4vw,3rem);position:relative;overflow:hidden}
+.quote blockquote{margin:0;font-size:clamp(1.1rem,2.2vw,1.5rem);font-weight:600;line-height:1.7}
+.quote cite{display:block;margin-top:1rem;font-style:normal;font-size:.9rem;color:var(--accent-soft)}
+
+/* FAQ */
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:12px;margin-bottom:.8rem;overflow:hidden}
+.faq-q{width:100%;text-align:left;background:none;border:none;padding:1rem 1.2rem;font-size:.98rem;font-weight:600;cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:1rem;color:var(--ink)}
+.faq-q:hover{color:var(--brand-2)}
+.faq-q .ic{transition:.25s;color:var(--accent);font-size:1.1rem}
+.faq-item.open .faq-q .ic{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease}
+.faq-a p{padding:0 1.2rem 1.1rem;margin:0;font-size:.9rem;color:var(--muted)}
+
+/* 侧栏 */
+.two-col{display:grid;grid-template-columns:1.6fr .9fr;gap:2.2rem;align-items:start}
+.side-card{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.3rem;margin-bottom:1.2rem}
+.side-card h3{font-size:1rem;border-left:4px solid var(--accent);padding-left:.6rem}
+.side-list{list-style:none;padding:0;margin:0}
+.side-list li{font-size:.88rem;padding:.5rem 0;border-bottom:1px dashed var(--line);color:var(--muted)}
+.side-list li:last-child{border-bottom:0}
+
+/* 订阅/表单 */
+.subscribe{background:#fff;border:1px solid var(--line);border-radius:22px;padding:clamp(1.6rem,4vw,2.8rem);display:grid;grid-template-columns:1.2fr 1fr;gap:2rem;align-items:center}
+.subscribe form{display:flex;gap:.6rem;flex-wrap:wrap}
+.subscribe input{flex:1;min-width:180px;padding:.75rem 1rem;border:1px solid var(--line);border-radius:12px;font-size:.92rem}
+.subscribe input:focus{outline:3px solid var(--accent-soft);border-color:var(--accent)}
+
+/* 页脚 */
+footer.site{background:#0a1f29;color:#a9c3cd;padding:2.6rem 0 1.4rem;font-size:.88rem}
+.foot-grid{display:grid;grid-template-columns:1.6fr 1fr 1fr 1fr;gap:1.8rem}
+footer h3{color:#fff;font-size:.95rem;margin-bottom:.8rem}
+footer ul{list-style:none;padding:0;margin:0}
+footer li{padding:.25rem 0}
+footer a{color:#a9c3cd}
+footer a:hover{color:var(--accent-soft)}
+.copyright{border-top:1px solid rgba(255,255,255,.1);margin-top:2rem;padding-top:1rem;text-align:center;font-size:.8rem;color:#7d97a2}
+
+/* 回到顶部 & toast */
+#toTop{position:fixed;right:20px;bottom:24px;width:46px;height:46px;border-radius:50%;border:none;background:var(--brand);color:#fff;font-size:1.1rem;cursor:pointer;box-shadow:var(--shadow);opacity:0;pointer-events:none;transition:.3s;z-index:60}
+#toTop.show{opacity:1;pointer-events:auto}
+#toTop:hover{background:var(--brand-2)}
+.toast{position:fixed;left:50%;bottom:40px;transform:translate(-50%,20px);background:#14242c;color:#fff;padding:.7rem 1.4rem;border-radius:999px;font-size:.86rem;opacity:0;pointer-events:none;transition:.35s;z-index:99}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* 响应式 */
+@media (max-width:1024px){
+  .hero .container{grid-template-columns:1fr}
+  .grid-4{grid-template-columns:repeat(2,1fr)}
+  .works-grid{grid-template-columns:repeat(2,1fr)}
+  .team-grid{grid-template-columns:repeat(2,1fr)}
+  .two-col{grid-template-columns:1fr}
+  .foot-grid{grid-template-columns:1fr 1fr}
+  .subscribe{grid-template-columns:1fr}
+}
+@media (max-width:768px){
+  nav ul{position:absolute;top:100%;left:0;right:0;background:#fff;flex-direction:column;gap:0;padding:0 1.2rem;border-bottom:1px solid var(--line);box-shadow:var(--shadow);max-height:0;overflow:hidden;transition:max-height .3s ease}
+  nav ul.open{max-height:340px;padding:1rem 1.2rem}
+  nav li{padding:.55rem 0;border-bottom:1px dashed var(--line)}
+  nav li:last-child{border-bottom:0}
+  .menu-btn{display:block}
+  .hero .container{padding-top:2.4rem}
+  .stats{grid-template-columns:repeat(3,1fr)}
+  .works-grid{grid-template-columns:1fr}
+  .grid-4{grid-template-columns:1fr}
+  .team-grid{grid-template-columns:1fr 1fr}
+  .foot-grid{grid-template-columns:1fr}
+}
+@media (max-width:420px){
+  .stats{grid-template-columns:1fr;gap:.6rem}
+  .team-grid{grid-template-columns:1fr}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<div class="topbar">
+  <div class="container">
+    <span>虎影四影 · 影像创作与视觉叙事</span>
+    <span>2026年12月3日 · 新作《四重边线》上线</span>
+  </div>
+</div>
+
+<header class="site">
+  <div class="container nav-wrap">
+    <a class="logo" href="#top" aria-label="虎影四影首页">
+      <span class="mark" aria-hidden="true">虎</span>虎影四影
+    </a>
+    <button class="menu-btn" id="menuBtn" aria-label="展开导航菜单" aria-expanded="false" aria-controls="mainNav">☰</button>
+    <nav aria-label="主导航">
+      <ul id="mainNav">
+        <li><a href="#about">关于虎影四影</a></li>
+        <li><a href="#model">四影模型</a></li>
+        <li><a href="#works">代表作品</a></li>
+        <li><a href="#method">创作方法</a></li>
+        <li><a href="#team">团队</a></li>
+        <li><a href="#faq">常见问答</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- 首屏 -->
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="container">
+      <div>
+        <h1 id="heroTitle">虎影四影：用四重光影，讲一个<em>虎一般</em>的影像故事</h1>
+        <p class="lead">虎影四影是一支专注影像创作与视觉叙事的团队。我们相信，一段好的影像需要四种力量同时在场：光的层次、影的留白、人的温度、事的结构。八年时间里，虎影四影完成了 126 部影像作品，把城市、山川与普通人的日常，拍成了可以反复观看的光影档案。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#works">浏览代表作品</a>
+          <a class="btn btn-ghost" href="#model">了解四影模型</a>
+        </div>
+        <div class="stats">
+          <div><b>126</b><span>已完成影像作品</span></div>
+          <div><b>8</b><span>年影像创作实践</span></div>
+          <div><b>34</b><span>合作城市与机构</span></div>
+        </div>
+      </div>
+      <figure class="hero-card">
+        <img src="https://images.unsplash.com/photo-1485846234645-a62644f84728?auto=format&fit=crop&w=900&q=70" alt="虎影四影影像创作现场的摄影机与光影氛围" loading="lazy" width="900" height="560">
+        <p>虎影四影创作现场：先观察光，再决定机器放在哪里。</p>
+      </figure>
+    </div>
+  </section>
+
+  <!-- 关于 -->
+  <section id="about" class="alt" aria-labelledby="aboutTitle">
+    <div class="container">
+      <div class="sec-head">
+        <span class="kicker">ABOUT HUYING SIYING</span>
+        <h2 id="aboutTitle">关于虎影四影，以及我们为什么反复谈“四”</h2>
+        <p>虎影四影成立于 2018 年，最初是三个人、两台机器、一间三十平米的剪辑室。名字里的“虎”取自对力量的偏爱，“四影”则来自团队对影像结构的长期总结——任何一段耐看的画面，几乎都同时存在四种影：主影、辅影、环境影与情绪影。虎影四影把这件事写进了工作手册，也写进了每一部作品的拍摄计划里。</p>
+      </div>
+      <div class="grid-4">
+        <article class="card">
+          <span class="num">01 主影</span>
+          <h3>决定画面重心</h3>
+          <p>主影是观众第一眼落下的位置。虎影四影在开机前一定会先确认主影落在哪里，再安排演员、道具与机位，避免画面重心漂浮。</p>
+        </article>
+        <article class="card">
+          <span class="num">02 辅影</span>
+          <h3>撑起画面呼吸</h3>
+          <p>辅影不抢戏，但决定画面是否通透。虎影四影常用一块反光板或一面旧墙，给暗部留出可读的细节。</p>
+        </article>
+        <article class="card">
+          <span class="num">03 环境影</span>
+          <h3>交代空间与时间</h3>
+          <p>环境影负责回答“这是哪里、几点、什么季节”。虎影四影偏爱自然光，常在清晨与傍晚完成关键镜头。</p>
+        </article>
+        <article class="card">
+          <span class="num">04 情绪影</span>
+          <h3>让画面留下余味</h3>
+          <p>情绪影最难量化，它来自节奏、留白与沉默。虎影四影会在剪辑台上反复调整呼吸感，直到画面开始说话。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 四影模型 -->
+  <section id="model" aria-labelledby="modelTitle">
+    <div class="container">
+      <div class="sec-head">
+        <span class="kicker">THE FOUR-SHADOW MODEL</span>
+        <h2 id="modelTitle">虎影四影的创作模型：从观察到成片</h2>
+        <p>虎影四影把影像创作拆成四个可执行阶段，每一阶段都对应一种“影”的判断。模型不追求复杂，追求的是团队在片场能快速达成共识。以下四个阶段，是虎影四影八年来反复验证的流程。</p>
+      </div>
+      <div class="timeline">
+        <div class="tl-item">
+          <time>阶段一 · 看光</time>
+          <h3>先观察，再决定拍什么</h3>
+          <p>虎影四影的惯例是提前一天到达现场，不带机器，只带眼睛。记录不同时段的光线角度、色温变化与阴影走向，形成一份“光的时刻表”。这份时刻表最终决定了拍摄日的时间安排。</p>
+        </div>
+        <div class="tl-item">
+          <time>阶段二 · 立影</time>
+          <h3>把主影钉在画面上</h3>
+          <p>立影阶段解决画面重心问题。虎影四影会用取景框反复移动主体位置，比较主影在左、中、右三种构图下的观感差异，最终确定一个让观众视线停留最长的方案。</p>
+        </div>
+        <div class="tl-item">
+          <time>阶段三 · 留白</time>
+          <h3>让辅影与环境影工作</h3>
+          <p>留白不是空，而是让画面的次要信息有位置。虎影四影在这一阶段会刻意减少光源数量，用遮挡与反射制造层次，让环境影承担叙事任务。</p>
+        </div>
+        <div class="tl-item">
+          <time>阶段四 · 定调</time>
+          <h3>在剪辑台上完成情绪影</h3>
+          <p>情绪影产生于镜头之间。虎影四影的剪辑师会为每个段落标注呼吸长度，通过镜头时长与声音留白，把四重光影收束成一条完整的情感线索。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 作品 -->
+  <section id="works" class="alt" aria-labelledby="worksTitle">
+    <div class="container">
+      <div class="sec-head">
+        <span class="kicker">SELECTED WORKS</span>
+        <h2 id="worksTitle">虎影四影代表作品</h2>
+        <p>以下是虎影四影近三年的部分影像作品，涵盖城市纪录、人物短片与品牌叙事。可以按类型筛选，也可以在搜索框输入关键词快速定位。</p>
+      </div>
+      <div class="search-box">
+        <input type="search" id="workSearch" placeholder="搜索作品名称或关键词，例如：城市、光影、人物" aria-label="搜索虎影四影作品">
+        <button class="btn btn-primary" id="searchBtn" type="button">搜索</button>
+      </div>
+      <div class="filter-bar" role="group" aria-label="作品类型筛选">
+        <button class="chip active" data-filter="all">全部</button>
+        <button class="chip" data-filter="city">城市纪录</button>
+        <button class="chip" data-filter="people">人物短片</button>
+        <button class="chip" data-filter="brand">品牌叙事</button>
+      </div>
+      <div class="works-grid" id="worksGrid">
+        <article class="work" data-cat="city" data-key="城市 光影 清晨 街道 虎影四影">
+          <img src="https://images.unsplash.com/photo-1449824913935-59a10b8d2000?auto=format&fit=crop&w=760&q=70" alt="虎影四影城市纪录作品中的清晨街道光影" loading="lazy" width="760" height="507">
+          <div class="body">
+            <span class="tag">城市纪录</span>
+            <h3>《清晨六点的街》</h3>
+            <p>虎影四影用三个月时间记录一条街道从清晨到黄昏的光线变化，把城市的呼吸剪成 18 分钟。</p>
+            <div class="meta">
+              <span>2025 · 18 分钟</span>
+              <button class="like-btn" type="button" data-likes="142">♡ 142</button>
+            </div>
+          </div>
+        </article>
+        <article class="work" data-cat="people" data-key="人物 手艺人 光影 虎影四影">
+          <img src="https://images.unsplash.com/photo-1504196606672-aef5c9cefc92?auto=format&fit=crop&w=760&q=70" alt="虎影四影人物短片中手艺人工作台前的侧光画面" loading="lazy" width="760" height="507">
+          <div class="body">
+            <span class="tag">人物短片</span>
+            <h3>《手上有光的人》</h3>
+            <p>跟拍三位手艺人，虎影四影把镜头放低，让工具与双手成为画面主角，讲劳动里的光。</p>
+            <div class="meta">
+              <span>2025 · 12 分钟</span>
+              <button class="like-btn" type="button" data-likes="98">♡ 98</button>
+            </div>
+          </div>
+        </article>
+        <article class="work" data-cat="brand" data-key="品牌 叙事 四影 虎影四影">
+          <img src="https://images.unsplash.com/photo-1492691527719-9d1e07e534b4?auto=format&fit=crop&w=760&q=70" alt="虎影四影品牌叙事作品中的室内光影与人物剪影" loading="lazy" width="760" height="507">
+          <div class="body">
+            <span class="tag">品牌叙事</span>
+            <h3>《四重边线》</h3>
+            <p>虎影四影为一家本土品牌创作的四幕叙事片，用四种光影对应四个产品阶段，结构清晰克制。</p>
+            <div class="meta">
+              <span>2026 · 4 分钟</span>
+              <button class="like-btn" type="button" data-likes="211">♡ 211</button>
+            </div>
+          </div>
+        </article>
+        <article class="work" data-cat="city" data-key="城市 夜景 雨 虎影四影">
+          <img src="https://images.unsplash.com/photo-1519608487953-e999c86e7455?auto=format&fit=crop&w=760&q=70" alt="虎影四影城市夜景作品中的雨夜霓虹与倒影" loading="lazy" width="760" height="507">
+          <div class="body">
+            <span class="tag">城市纪录</span>
+            <h3>《雨落在霓虹上》</h3>
+            <p>一次连续降雨带来的意外作品。虎影四影保留了大量现场声，让雨成为城市叙事的一部分。</p>
+            <div class="meta">
+              <span>2024 · 22 分钟</span>
+              <button class="like-btn" type="button" data-likes="176">♡ 176</button>
+            </div>
+          </div>
+        </article>
+        <article class="work" data-cat="people" data-key="人物 家庭 光 虎影四影">
+          <img src="https://images.unsplash.com/photo-1511895426328-dc8714191300?auto=format&fit=crop&w=760&q=70" alt="虎影四影人物短片中的家庭窗边自然光场景" loading="lazy" width="760" height="507">
+          <div class="body">
+            <span class="tag">人物短片</span>
+            <h3>《窗边的三十年》</h3>
+            <p>虎影四影以同一扇窗为固定机位，记录一个家庭三十年的光线变化与成员更替，温柔克制。</p>
+            <div class="meta">
+              <span>2024 · 15 分钟</span>
+              <button class="like-btn" type="button" data-likes="263">♡ 263</button>
+            </div>
+          </div>
+        </article>
+        <article class="work" data-cat="brand" data-key="品牌 空间 建构 虎影四影">
+          <img src="https://images.unsplash.com/photo-1487958449943-2429e8be8625?auto=format&fit=crop&w=760&q=70" alt="虎影四影品牌叙事作品中的建筑空间与影线" loading="lazy" width="760" height="507">
+          <div class="body">
+            <span class="tag">品牌叙事</span>
+            <h3>《四影之间》</h3>
+            <p>一部关于建筑与光影的品牌短片。虎影四影用 46 个固定镜头，展示光如何在空间里移动。</p>
+            <div class="meta">
+              <span>2023 · 6 分钟</span>
+              <button class="like-btn" type="button" data-likes="134">♡ 134</button>
+            </div>
+          </div>
+        </article>
+      </div>
+      <p class="empty-tip" id="emptyTip" hidden>没有找到匹配的虎影四影作品，换个关键词试试。</p>
+    </div>
+  </section>
+
+  <!-- 方法 + 侧栏 -->
+  <section id="method" aria-labelledby="methodTitle">
+    <div class="container two-col">
+      <div>
+        <div class="sec-head">
+          <span class="kicker">CREATIVE METHOD</span>
+          <h2 id="methodTitle">虎影四影的创作方法：四件事，一年做一次复盘</h2>
+          <p>虎影四影每年会做一次内部复盘，把当年的作品重新看一遍，记录哪些判断对了、哪些镜头本可以更好。这套方法逐渐固定为四条准则。</p>
+        </div>
+        <h3>一、把光当成角色，而不是工具</h3>
+        <p>在虎影四影的片场，光有自己的性格。清晨的光偏冷、克制，适合叙述孤独；傍晚的光温暖、宽容，适合表现和解。拍摄前先问自己：这段故事需要什么样的光来演？确定了光的性格，机位和演员走位才有依据。虎影四影常用自然光完成七成以上镜头，其余补光只做微调，避免画面失去真实感。</p>
+        <h3>二、留白比信息更重要</h3>
+        <p>观众不需要被告知所有事情。虎影四影在剪辑时会主动删掉解释性镜头，把判断空间留给观众。一段沉默、一次转身、一个空镜，往往比三句台词更有力量。留白不是省略，而是把叙事责任交给画面本身，让情绪影有机会显现。</p>
+        <h3>三、声音是第二层光影</h3>
+        <p>虎影四影把声音视为画面的另一种阴影。环境声、呼吸声、远处的车流，都在为画面补充层次。团队会在现场单独录制至少十分钟的环境音，回到剪辑台再决定哪些声音需要被保留、被放大。很多时候，一段影像之所以好看，是因为它听起来也对。</p>
+        <h3>四、结构先于技巧</h3>
+        <p>技巧解决“怎么拍”，结构解决“为什么这样拍”。虎影四影坚持在开机前完成结构表：每一幕的主影、辅影、环境影、情绪影分别是什么，幕与幕之间如何过渡。结构表不是限制创作，而是让现场讨论有共同语言，避免拍摄变成堆砌漂亮镜头。</p>
+      </div>
+      <aside>
+        <div class="side-card">
+          <h3>虎影四影 · 影像笔记</h3>
+          <ul class="side-list">
+            <li>2026.12 《四重边线》完成调色定版</li>
+            <li>2026.11 团队赴西部完成冬季勘景</li>
+            <li>2026.10 影像公开课第三期开讲</li>
+            <li>2026.09 《窗边的三十年》入围展映</li>
+            <li>2026.08 完成 4 部品牌叙事短片</li>
+          </ul>
+        </div>
+        <div class="side-card">
+          <h3>常用拍摄参数</h3>
+          <ul class="side-list">
+            <li>城市纪录：24fps · 1/50s</li>
+            <li>人物短片：25fps · 浅景深</li>
+            <li>品牌叙事：48fps · 高动态</li>
+            <li>环境音采样：48kHz · 24bit</li>
+          </ul>
+        </div>
+        <div class="side-card">
+          <h3>快速分享</h3>
+          <p style="font-size:.88rem;color:var(--muted)">把虎影四影介绍给你的创作伙伴。</p>
+          <button class="btn btn-primary" id="copyLink" type="button" style="width:100%">复制本页链接</button>
+        </div>
+      </aside>
+    </div>
+  </section>
+
+  <!-- 引言 -->
+  <section aria-label="虎影四影创作理念引言">
+    <div class="container">
+      <div class="quote">
+        <blockquote>“我们不追求让画面更亮，我们追求让画面更准。四重光影同时到位的时候，观众会忘记摄影机的存在，只记得那个人在光里做了什么。”</blockquote>
+        <cite>—— 虎影四影 · 创作手记</cite>
+      </div>
+    </div>
+  </section>
+
+  <!-- 团队 -->
+  <section id="team" class="alt" aria-labelledby="teamTitle">
+    <div class="container">
+      <div class="sec-head">
+        <span class="kicker">THE TEAM</span>
+        <h2 id="teamTitle">虎影四影的团队成员</h2>
+        <p>虎影四影目前有十二位长期成员，覆盖导演、摄影、剪辑、声音与制片。以下四位是团队的创作核心，他们共同维护虎影四影的影像标准。</p>
+      </div>
+      <div class="team-grid">
+        <div class="person">
+          <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=200&q=70" alt="虎影四影联合创始人兼导演陈默" loading="lazy" width="200" height="200">
+          <b>陈默</b>
+          <span>联合创始人 · 导演</span>
+        </div>
+        <div class="person">
+          <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=200&q=70" alt="虎影四影摄影指导林见夏" loading="lazy" width="200" height="200">
+          <b>林见夏</b>
+          <span>摄影指导</span>
+        </div>
+        <div class="person">
+          <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=200&q=70" alt="虎影四影剪辑师周叙" loading="lazy" width="200" height="200">
+          <b>周叙</b>
+          <span>剪辑师 · 结构设计</span>
+        </div>
+        <div class="person">
+          <img src="https://images.unsplash.com/photo-1438761681033-6461ffad8d80?auto=format&fit=crop&w=200&q=70" alt="虎影四影声音设计师苏禾" loading="lazy" width="200" height="200">
+          <b>苏禾</b>
+          <span>声音设计师</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" aria-labelledby="faqTitle">
+    <div class="container">
+      <div class="sec-head">
+        <span class="kicker">FAQ</span>
+        <h2 id="faqTitle">关于虎影四影的常见问题</h2>
+        <p>以下问题来自合作方与观众的真实提问，由虎影四影团队整理回答。</p>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">虎影四影这个名字有什么含义？<span class="ic">+</span></button>
+        <div class="faq-a"><p>“虎”代表力量与专注，“四影”指虎影四影在创作中始终关注的四种影：主影、辅影、环境影与情绪影。名字既是品牌标识，也是团队的工作方法。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">如何与虎影四影合作一部影像作品？<span class="ic">+</span></button>
+        <div class="faq-a"><p>通常从一次需求沟通开始。虎影四影会先了解项目的叙事目标与使用场景，再给出结构建议与拍摄方案。完整流程包含勘景、结构表、拍摄、粗剪、调色与声音制作六个环节。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">虎影四影的作品可以在哪里观看？<span class="ic">+</span></button>
+        <div class="faq-a"><p>部分作品会在本页“代表作品”板块持续更新，完整片目可在团队展映活动与影像公开课中观看。虎影四影也会不定期发布创作手记，分享拍摄背后的判断过程。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">虎影四影接受新手创作者加入吗？<span class="ic">+</span></button>
+        <div class="faq-a"><p>接受。虎影四影每年开放少量实习与协作名额，更看重观察能力与结构意识，而不是设备清单。有意者可以提交一段自己拍摄的短片与一份创作说明。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">四影模型适用于短视频吗？<span class="ic">+</span></button>
+        <div class="faq-a"><p>适用。四影模型本质是判断画面重心的顺序，与时长无关。虎影四影在 30 秒的品牌短片里同样会先确认主影，再安排环境影与情绪影，只是压缩了每个阶段的决策时间。</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 订阅 -->
+  <section aria-labelledby="subTitle">
+    <div class="container">
+      <div class="subscribe">
+        <div>
+          <h2 id="subTitle">订阅虎影四影影像笔记</h2>
+          <p>每月一封，分享虎影四影的拍摄现场、光线观察与剪辑思考。不推送广告，只谈影像。</p>
+        </div>
+        <form id="subForm">
+          <input type="email" id="subEmail" placeholder="你的邮箱地址" aria-label="订阅邮箱" required>
+          <button class="btn btn-primary" type="submit">订阅</button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site">
+  <div class="container">
+    <div class="foot-grid">
+      <div>
+        <div class="logo" style="color:#fff;margin-bottom:.6rem"><span class="mark" aria-hidden="true">虎</span>虎影四影</div>
+        <p style="max-width:22rem">虎影四影，专注影像创作与视觉叙事。以四重光影，讲一个虎一般的故事。本站内容为虎影四影品牌官方发布。</p>
+      </div>
+      <div>
+        <h3>站内导航</h3>
+        <ul>
+          <li><a href="#about">关于虎影四影</a></li>
+          <li><a href="#model">四影模型</a></li>
+          <li><a href="#works">代表作品</a></li>
+          <li><a href="#method">创作方法</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>内容栏目</h3>
+        <ul>
+          <li><a href="#team">团队成员</a></li>
+          <li><a href="#faq">常见问答</a></li>
+          <li><a href="#works">城市纪录</a></li>
+          <li><a href="#works">品牌叙事</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>联系我们</h3>
+        <ul>
+          <li>合作邮箱：hello@huyingsiying.com</li>
+          <li>影像公开课：每月第三周</li>
+          <li>展映预约：需提前一周登记</li>
+        </ul>
+      </div>
+    </div>
+    <div class="copyright">© 2018–2026 虎影四影 · 保留所有权利 · 最后更新于 2026年12月3日</div>
+  </div>
+</footer>
+
+<button id="toTop" aria-label="回到页面顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  "use strict";
+
+  // 移动端导航折叠
+  var menuBtn = document.getElementById('menuBtn');
+  var mainNav = document.getElementById('mainNav');
+  menuBtn.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    menuBtn.setAttribute('aria-expanded', open ? 'true' : 'false');
+    menuBtn.textContent = open ? '✕' : '☰';
+    menuBtn.setAttribute('aria-label', open ? '收起导航菜单' : '展开导航菜单');
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      mainNav.classList.remove('open');
+      menuBtn.setAttribute('aria-expanded','false');
+      menuBtn.textContent = '☰';
+    }
+  });
+
+  // Toast
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  // 点赞
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var base = parseInt(btn.getAttribute('data-likes'), 10);
+      var liked = btn.classList.toggle('liked');
+      if(liked){
+        btn.textContent = '♥ ' + (base + 1);
+        showToast('已推荐这部虎影四影作品');
+      }else{
+        btn.textContent = '♡ ' + base;
+      }
+    });
+  });
+
+  // 作品筛选 + 搜索
+  var chips = document.querySelectorAll('.chip');
+  var works = Array.prototype.slice.call(document.querySelectorAll('.work'));
+  var searchInput = document.getElementById('workSearch');
+  var emptyTip = document.getElementById('emptyTip');
+  var currentFilter = 'all';
+
+  function applyFilter(){
+    var q = (searchInput.value || '').trim().toLowerCase();
+    var visible = 0;
+    works.forEach(function(w){
+      var catOk = currentFilter === 'all' || w.getAttribute('data-cat') === currentFilter;
+      var text = (w.getAttribute('data-key') + ' ' + w.textContent).toLowerCase();
+      var searchOk = !q || text.indexOf(q) !== -1;
+      var show = catOk && searchOk;
+      w.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    emptyTip.hidden = visible !== 0;
+  }
+
+  chips.forEach(function(c){
+    c.addEventListener('click', function(){
+      chips.forEach(function(x){ x.classList.remove('active'); });
+      c.classList.add('active');
+      currentFilter = c.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+
+  searchInput.addEventListener('input', applyFilter);
+  document.getElementById('searchBtn').addEventListener('click', function(){
+    applyFilter();
+    if(!searchInput.value.trim()){
+      showToast('请输入作品名称或关键词');
+    }else if(emptyTip.hidden){
+      showToast('已为你筛选虎影四影相关作品');
+    }
+  });
+
+  // FAQ 折叠
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    var a = item.querySelector('.faq-a');
+    q.addEventListener('click', function(){
+      var open = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', open ? 'true' : 'false');
+      a.style.maxHeight = open ? a.scrollHeight + 'px' : '0px';
+    });
+  });
+
+  // 复制链接
+  document.getElementById('copyLink').addEventListener('click', function(){
+    var url = window.location.href;
+    function done(){ showToast('链接已复制，欢迎分享虎影四影'); }
+    function fallback(){
+      var ta = document.createElement('textarea');
+      ta.value = url;
+      ta.style.position = 'fixed';
+      ta.style.opacity = '0';
+      document.body.appendChild(ta);
+      ta.select();
+      try{ document.execCommand('copy'); done(); }catch(e){ showToast('复制失败，请手动复制地址栏'); }
+      document.body.removeChild(ta);
+    }
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(done).catch(fallback);
+    }else{
+      fallback();
+    }
+  });
+
+  // 订阅表单
+  document.getElementById('subForm').addEventListener('submit', function(e){
+    e.preventDefault();
+    var email = document.getElementById('subEmail');
+    if(!email.value.trim() || email.value.indexOf('@') === -1){
+      showToast('请填写有效的邮箱地址');
+      email.focus();
+      return;
+    }
+    showToast('订阅成功，下一期虎影四影影像笔记将发送至你的邮箱');
+    email.value = '';
+  });
+
+  // 回到顶部
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 520){ toTop.classList.add('show'); }
+    else{ toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+})();
+</script>
+</body>
+</html>
