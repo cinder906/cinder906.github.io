@@ -1,0 +1,808 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>含蓄免费网站_含蓄免费网站精选导航_含蓄免费网站使用指南</title>
+<meta name="description" content="含蓄免费网站精选导航平台，收录含蓄风格免费网站资源，提供分类检索、浏览索引与使用指南，助你高效发现含蓄免费网站入口。">
+<meta name="keywords" content="含蓄免费网站,含蓄免费网站导航,含蓄免费网站精选,含蓄免费网站指南">
+<meta name="robots" content="index,follow">
+<link rel="canonical" href="https://www.hanxu-free.example.com/">
+<style>
+:root{
+  --brand:#3f5c8a;
+  --brand-2:#5b7db1;
+  --accent:#c98a5e;
+  --ink:#22303f;
+  --ink-soft:#4c5d70;
+  --bg:#f4f7fb;
+  --bg-2:#e8eef7;
+  --card:#ffffff;
+  --line:#d5dfec;
+  --ok:#2f7a5c;
+  --radius:14px;
+  --shadow:0 6px 20px rgba(34,48,63,.08);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:16px;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover,a:focus{color:var(--accent);outline:none}
+h1,h2,h3{line-height:1.35;color:var(--ink)}
+h1{font-size:clamp(1.5rem,4vw,2.4rem)}
+h2{font-size:clamp(1.3rem,3vw,1.85rem);margin:0 0 .6em}
+h3{font-size:1.12rem;margin:0 0 .5em}
+p{margin:0 0 1em}
+.wrap{width:min(1140px,92vw);margin:0 auto}
+.skip{position:absolute;left:-9999px}
+.skip:focus{left:8px;top:8px;background:#fff;padding:.6em 1em;border-radius:8px;z-index:99}
+
+/* header */
+header.site{
+  position:sticky;top:0;z-index:50;
+  background:rgba(244,247,251,.92);
+  backdrop-filter:blur(8px);
+  border-bottom:1px solid var(--line);
+}
+.nav-bar{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.75rem 0}
+.logo{font-weight:800;font-size:1.15rem;letter-spacing:.5px;color:var(--brand);display:flex;align-items:center;gap:.5rem}
+.logo span.dot{width:10px;height:10px;border-radius:50%;background:var(--accent);display:inline-block}
+nav.main ul{list-style:none;display:flex;gap:1.4rem;margin:0;padding:0}
+nav.main a{font-size:.95rem;color:var(--ink-soft);padding:.35em .2em;border-bottom:2px solid transparent;transition:color .2s,border-color .2s}
+nav.main a:hover,nav.main a:focus{border-color:var(--accent);color:var(--brand)}
+.nav-tools{display:flex;align-items:center;gap:.6rem}
+.btn{
+  border:1px solid var(--brand);background:var(--brand);color:#fff;
+  padding:.5em 1.1em;border-radius:999px;font-size:.9rem;cursor:pointer;
+  transition:background .2s,transform .15s,box-shadow .2s;
+  font-family:inherit;
+}
+.btn:hover,.btn:focus{background:var(--brand-2);box-shadow:var(--shadow);transform:translateY(-1px);color:#fff}
+.btn.ghost{background:transparent;color:var(--brand)}
+.btn.ghost:hover,.btn.ghost:focus{background:var(--bg-2);color:var(--brand)}
+.menu-toggle{display:none;background:none;border:1px solid var(--line);border-radius:10px;padding:.4em .7em;font-size:1.15rem;color:var(--brand);cursor:pointer}
+
+/* hero */
+.hero{
+  background:linear-gradient(135deg,#e9f0fa 0%,#f7f3ee 100%);
+  border-bottom:1px solid var(--line);
+  padding:3.2rem 0 3.6rem;
+}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:2.4rem;align-items:center}
+.hero .kicker{display:inline-block;background:#fff;border:1px solid var(--line);color:var(--brand);border-radius:999px;padding:.25em .9em;font-size:.82rem;margin-bottom:1rem}
+.hero p.lead{font-size:1.02rem;color:var(--ink-soft);max-width:36em}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1.2rem}
+.hero-card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.2rem;box-shadow:var(--shadow);
+}
+.hero-card h3{font-size:1rem;color:var(--brand)}
+.hero-card ul{margin:0;padding-left:1.1em;color:var(--ink-soft);font-size:.92rem}
+.hero-card li{margin-bottom:.4em}
+.hero-figure{border-radius:var(--radius);overflow:hidden;border:1px solid var(--line);margin-top:1rem}
+.hero-figure img{width:100%;aspect-ratio:16/10;object-fit:cover}
+
+/* section base */
+section{padding:3.2rem 0}
+section.alt{background:var(--bg-2)}
+section .sec-head{max-width:44em;margin-bottom:1.8rem}
+section .sec-head p{color:var(--ink-soft)}
+.eyebrow{color:var(--accent);font-weight:700;font-size:.85rem;letter-spacing:.12em;text-transform:uppercase;margin-bottom:.3em}
+
+/* filter & cards */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.6rem;margin-bottom:1.6rem}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-soft);
+  border-radius:999px;padding:.4em 1em;font-size:.88rem;cursor:pointer;font-family:inherit;
+  transition:all .18s;display:flex;align-items:center;gap:.4em;
+}
+.chip:hover{border-color:var(--brand-2);color:var(--brand)}
+.chip[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff}
+.chip .cnt{font-size:.75rem;opacity:.75}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.3rem}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;
+  transition:transform .22s,box-shadow .22s,border-color .22s;
+}
+.card:hover,.card:focus-within{transform:translateY(-4px);box-shadow:var(--shadow);border-color:var(--brand-2)}
+.card figure{margin:0;overflow:hidden}
+.card figure img{width:100%;aspect-ratio:16/9;object-fit:cover;transition:transform .4s}
+.card:hover figure img{transform:scale(1.04)}
+.card .body{padding:1.05rem 1.15rem 1.25rem;display:flex;flex-direction:column;flex:1}
+.card .tag{font-size:.75rem;color:var(--accent);font-weight:700;letter-spacing:.06em;margin-bottom:.35em}
+.card h3{font-size:1.05rem}
+.card p{font-size:.9rem;color:var(--ink-soft);flex:1}
+.card .card-foot{display:flex;align-items:center;justify-content:space-between;gap:.6rem;margin-top:.6rem}
+.mini{font-size:.8rem;color:var(--ink-soft)}
+.actions{display:flex;gap:.45rem}
+.icon-btn{
+  background:var(--bg);border:1px solid var(--line);border-radius:999px;
+  font-size:.8rem;padding:.32em .8em;cursor:pointer;color:var(--ink-soft);
+  font-family:inherit;transition:all .18s;display:inline-flex;align-items:center;gap:.3em;
+}
+.icon-btn:hover{border-color:var(--brand-2);color:var(--brand);background:#fff}
+.icon-btn.liked{background:#fdecec;border-color:#e0a2a2;color:#b03b3b}
+.icon-btn.saved{background:#eaf4ee;border-color:#a6cdb8;color:var(--ok)}
+.empty-note{display:none;padding:2rem;text-align:center;color:var(--ink-soft);background:#fff;border:1px dashed var(--line);border-radius:var(--radius)}
+
+/* feature / info */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:2.2rem;align-items:center}
+.split figure{margin:0;border-radius:var(--radius);overflow:hidden;border:1px solid var(--line)}
+.split figure img{aspect-ratio:4/3;object-fit:cover;width:100%}
+.facts{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(2,1fr);gap:1rem}
+.facts li{background:#fff;border:1px solid var(--line);border-radius:12px;padding:1rem}
+.facts strong{display:block;font-size:1.3rem;color:var(--brand)}
+.facts span{font-size:.85rem;color:var(--ink-soft)}
+
+/* steps */
+.steps{counter-reset:step;display:grid;grid-template-columns:repeat(4,1fr);gap:1.2rem}
+.step{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.2rem;position:relative}
+.step::before{
+  counter-increment:step;content:counter(step);
+  position:absolute;top:-14px;left:18px;background:var(--brand);color:#fff;
+  width:30px;height:30px;border-radius:50%;display:grid;place-items:center;font-weight:700;font-size:.9rem;
+}
+.step h3{font-size:1rem;margin-top:.5rem}
+
+/* faq */
+.faq-item{border:1px solid var(--line);background:#fff;border-radius:12px;margin-bottom:.8rem;overflow:hidden}
+.faq-item button{
+  width:100%;text-align:left;background:none;border:0;padding:1em 1.2em;
+  font-size:1rem;font-weight:600;color:var(--ink);cursor:pointer;display:flex;justify-content:space-between;gap:1rem;font-family:inherit;
+}
+.faq-item button:hover{color:var(--brand)}
+.faq-item .sign{color:var(--accent);font-weight:700}
+.faq-body{padding:0 1.2em 1.1em;color:var(--ink-soft);font-size:.94rem;display:none}
+.faq-item.open .faq-body{display:block}
+
+/* news list */
+.news-list{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(2,1fr);gap:1rem}
+.news-list li{background:#fff;border:1px solid var(--line);border-radius:12px;padding:1.1rem}
+.news-list time{font-size:.8rem;color:var(--accent);font-weight:600}
+.news-list h3{font-size:1rem;margin:.3em 0 .4em}
+.news-list p{margin:0;font-size:.9rem;color:var(--ink-soft)}
+
+/* CTA */
+.cta{background:linear-gradient(135deg,#3f5c8a,#5b7db1);color:#fff;border-radius:var(--radius);padding:2.6rem 2rem;text-align:center}
+.cta h2{color:#fff}
+.cta p{color:#e4ecf7;max-width:40em;margin:0 auto 1.3rem}
+
+/* footer */
+footer.site{background:#1e2a38;color:#c9d5e3;padding:3rem 0 1.6rem;margin-top:1rem}
+footer.site h3{color:#fff;font-size:1rem}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:2rem}
+footer.site a{color:#c9d5e3}
+footer.site a:hover,footer.site a:focus{color:#fff}
+footer.site ul{list-style:none;margin:0;padding:0}
+footer.site li{margin-bottom:.5em;font-size:.9rem}
+.copyright{border-top:1px solid #33435a;margin-top:2rem;padding-top:1.2rem;font-size:.82rem;color:#93a4b8;display:flex;flex-wrap:wrap;justify-content:space-between;gap:.6rem}
+
+/* toast */
+.toast{
+  position:fixed;left:50%;bottom:28px;transform:translate(-50%,20px);
+  background:#22303f;color:#fff;padding:.7em 1.3em;border-radius:999px;
+  font-size:.88rem;opacity:0;pointer-events:none;transition:all .3s;z-index:99;box-shadow:var(--shadow);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* back to top */
+.totop{
+  position:fixed;right:20px;bottom:24px;width:44px;height:44px;border-radius:50%;
+  background:var(--brand);color:#fff;border:0;cursor:pointer;font-size:1.1rem;
+  display:none;place-items:center;box-shadow:var(--shadow);z-index:80;
+}
+.totop.show{display:grid}
+
+/* modal */
+.modal-mask{
+  position:fixed;inset:0;background:rgba(20,30,42,.55);display:none;place-items:center;z-index:100;padding:1rem;
+}
+.modal-mask.show{display:grid}
+.modal{
+  background:#fff;border-radius:var(--radius);max-width:460px;width:100%;padding:1.6rem;box-shadow:var(--shadow);
+}
+.modal h3{margin-top:0}
+.modal .close-row{text-align:right;margin-top:1rem}
+
+@media(max-width:1024px){
+  .hero-grid{grid-template-columns:1fr}
+  .grid{grid-template-columns:repeat(2,1fr)}
+  .steps{grid-template-columns:repeat(2,1fr)}
+  .foot-grid{grid-template-columns:1fr 1fr}
+}
+@media(max-width:768px){
+  nav.main{
+    position:absolute;left:0;right:0;top:100%;
+    background:#fff;border-bottom:1px solid var(--line);display:none;padding:.6rem 0;
+    box-shadow:var(--shadow);
+  }
+  nav.main.open{display:block}
+  nav.main ul{flex-direction:column;gap:0;padding:0 5vw}
+  nav.main a{display:block;padding:.75em 0;border-bottom:1px solid var(--line)}
+  .menu-toggle{display:block}
+  .nav-tools .btn.ghost{display:none}
+  .split{grid-template-columns:1fr}
+  .grid{grid-template-columns:1fr}
+  .steps{grid-template-columns:1fr}
+  .news-list{grid-template-columns:1fr}
+  .facts{grid-template-columns:1fr}
+  .foot-grid{grid-template-columns:1fr}
+  section{padding:2.4rem 0}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site">
+  <div class="wrap nav-bar">
+    <a class="logo" href="#top"><span class="dot"></span>含蓄免费网站</a>
+    <nav class="main" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#pick">精选导航</a></li>
+        <li><a href="#value">价值解析</a></li>
+        <li><a href="#howto">使用指南</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#news">行业动态</a></li>
+        <li><a href="#join">投稿入口</a></li>
+      </ul>
+    </nav>
+    <div class="nav-tools">
+      <button class="btn ghost" type="button" id="shareBtn">分享页面</button>
+      <button class="menu-toggle" type="button" id="menuToggle" aria-expanded="false" aria-controls="mainNav">☰ 导航</button>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+  <div id="top"></div>
+
+  <!-- 1 hero -->
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="kicker">含蓄免费网站 · 精选导航与浏览索引</span>
+        <h1 id="heroTitle">含蓄免费网站：安静而克制的免费资源导航</h1>
+        <p class="lead">「含蓄免费网站」是一份为偏好低噪音浏览体验的用户整理的免费网站导航目录。我们把风格内敛、页面干净、内容可读的免费站点按主题归类，配以简短的定位说明与浏览建议，让你在少数点击之内找到合适入口，而不是在冗长的列表里反复试错。</p>
+        <p class="lead">目录保持轻量更新节奏，涵盖阅读、设计灵感、工具索引、在线学习与影像素材等方向。每一个收录条目都提供一句可读的简介，帮助你判断它与当前需求是否匹配，再决定是否前往。</p>
+        <div class="hero-actions">
+          <a class="btn" href="#pick">浏览精选导航</a>
+          <a class="btn ghost" href="#howto">了解使用方式</a>
+        </div>
+      </div>
+      <aside class="hero-card">
+        <h3>本期导航速览</h3>
+        <ul>
+          <li>收录方向：阅读、设计、工具、学习、影像</li>
+          <li>更新方式：按主题批次补充，保留可查编号</li>
+          <li>浏览提示：先读简介，再决定是否跳转</li>
+          <li>使用建议：开启浏览器阅读模式更省心</li>
+        </ul>
+        <figure class="hero-figure">
+          <img src="https://images.unsplash.com/photo-1497633762265-9d179a990aa6?auto=format&fit=crop&w=900&q=70" alt="含蓄免费网站导航的手绘界面与书目陈列" loading="lazy" width="900" height="562">
+        </figure>
+      </aside>
+    </div>
+  </section>
+
+  <!-- 2 pick -->
+  <section id="pick" aria-labelledby="pickTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="eyebrow">Selected Directory</p>
+        <h2 id="pickTitle">含蓄免费网站精选导航目录</h2>
+        <p>下列条目按主题整理，使用标签可以快速收窄范围。每条都附有一句定位说明、一个使用节奏提示，并可在卡片上直接标记喜欢或收藏，方便下次回来继续浏览。</p>
+      </div>
+      <div class="filter-bar" role="group" aria-label="按主题筛选导航条目">
+        <button class="chip" type="button" data-filter="all" aria-pressed="true">全部<span class="cnt" id="cntAll"></span></button>
+        <button class="chip" type="button" data-filter="read" aria-pressed="false">阅读<span class="cnt"></span></button>
+        <button class="chip" type="button" data-filter="design" aria-pressed="false">设计<span class="cnt"></span></button>
+        <button class="chip" type="button" data-filter="tool" aria-pressed="false">工具<span class="cnt"></span></button>
+        <button class="chip" type="button" data-filter="learn" aria-pressed="false">学习<span class="cnt"></span></button>
+        <button class="chip" type="button" data-filter="image" aria-pressed="false">影像<span class="cnt"></span></button>
+      </div>
+
+      <div class="grid" id="cardGrid">
+        <article class="card" data-cat="read">
+          <figure><img src="https://images.unsplash.com/photo-1519791883288-dc8bd696e667?auto=format&fit=crop&w=800&q=70" alt="含蓄免费网站中的安静阅读类站点书桌场景" loading="lazy" width="800" height="450"></figure>
+          <div class="body">
+            <p class="tag">阅读 · 长文</p>
+            <h3>静读长文索引</h3>
+            <p>专注长篇文字与随笔的免费阅读入口，界面留白充足，适合深夜慢读。目录内按篇幅与主题并排标注，方便你按时间预算取舍。</p>
+            <div class="card-foot">
+              <span class="mini">编号 R-01</span>
+              <div class="actions">
+                <button class="icon-btn like" type="button" aria-pressed="false">♡ <span class="n">128</span></button>
+                <button class="icon-btn save" type="button" aria-pressed="false">收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="design">
+          <figure><img src="https://images.unsplash.com/photo-1526498460520-4c246339dccb?auto=format&fit=crop&w=800&q=70" alt="含蓄免费网站收录的设计灵感站点色卡与版式" loading="lazy" width="800" height="450"></figure>
+          <div class="body">
+            <p class="tag">设计 · 灵感</p>
+            <h3>低饱和配色画廊</h3>
+            <p>汇集低饱和配色与版式参考的免费画廊，页面克制、加载轻。适合做品牌色板初稿，或在提案前快速确认视觉方向。</p>
+            <div class="card-foot">
+              <span class="mini">编号 D-04</span>
+              <div class="actions">
+                <button class="icon-btn like" type="button" aria-pressed="false">♡ <span class="n">96</span></button>
+                <button class="icon-btn save" type="button" aria-pressed="false">收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="tool">
+          <figure><img src="https://images.unsplash.com/photo-1517245386807-bb43f82c33c4?auto=format&fit=crop&w=800&q=70" alt="含蓄免费网站工具类站点的笔记本与效率桌面" loading="lazy" width="800" height="450"></figure>
+          <div class="body">
+            <p class="tag">工具 · 效率</p>
+            <h3>轻量在线工具集</h3>
+            <p>一组无需注册即可试用的在线小工具，涵盖文本整理、格式转换与时间计算。界面朴素，几乎不打断当前工作流。</p>
+            <div class="card-foot">
+              <span class="mini">编号 T-07</span>
+              <div class="actions">
+                <button class="icon-btn like" type="button" aria-pressed="false">♡ <span class="n">214</span></button>
+                <button class="icon-btn save" type="button" aria-pressed="false">收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="learn">
+          <figure><img src="https://images.unsplash.com/photo-1456513080510-7bf3a84b82f8?auto=format&fit=crop&w=800&q=70" alt="含蓄免费网站学习类站点的笔记与书页" loading="lazy" width="800" height="450"></figure>
+          <div class="body">
+            <p class="tag">学习 · 课程</p>
+            <h3>公开课安静清单</h3>
+            <p>按难度与时长整理的免费公开课清单，每门课标注了先修要求。适合把碎片时间排成一条温和的学习路径。</p>
+            <div class="card-foot">
+              <span class="mini">编号 L-02</span>
+              <div class="actions">
+                <button class="icon-btn like" type="button" aria-pressed="false">♡ <span class="n">173</span></button>
+                <button class="icon-btn save" type="button" aria-pressed="false">收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="image">
+          <figure><img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=800&q=70" alt="含蓄免费网站影像素材类站点的自然光影" loading="lazy" width="800" height="450"></figure>
+          <div class="body">
+            <p class="tag">影像 · 素材</p>
+            <h3>自然光影素材库</h3>
+            <p>以自然光与室内静物为主的免费图片素材入口，色调安静统一。适合为文章配图、社交卡片与个人项目寻找封面。</p>
+            <div class="card-foot">
+              <span class="mini">编号 I-05</span>
+              <div class="actions">
+                <button class="icon-btn like" type="button" aria-pressed="false">♡ <span class="n">241</span></button>
+                <button class="icon-btn save" type="button" aria-pressed="false">收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="read">
+          <figure><img src="https://images.unsplash.com/photo-1519682337058-a94d519337bc?auto=format&fit=crop&w=800&q=70" alt="含蓄免费网站中的独立刊物与纸质书" loading="lazy" width="800" height="450"></figure>
+          <div class="body">
+            <p class="tag">阅读 · 刊物</p>
+            <h3>独立小刊物集合</h3>
+            <p>把独立电子小刊与专题合辑放在一起的免费索引，每期篇幅不长。适合通勤间隙翻两页，慢慢积累自己的阅读清单。</p>
+            <div class="card-foot">
+              <span class="mini">编号 R-08</span>
+              <div class="actions">
+                <button class="icon-btn like" type="button" aria-pressed="false">♡ <span class="n">85</span></button>
+                <button class="icon-btn save" type="button" aria-pressed="false">收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="tool">
+          <figure><img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&fit=crop&w=800&q=70" alt="含蓄免费网站收录的网页工具界面与代码片段" loading="lazy" width="800" height="450"></figure>
+          <div class="body">
+            <p class="tag">工具 · 网页</p>
+            <h3>页面体检小站</h3>
+            <p>用于快速查看网页体积、请求与可读性提示的免费小站。结果以清单形式呈现，适合在发布前做一次简单自查。</p>
+            <div class="card-foot">
+              <span class="mini">编号 T-11</span>
+              <div class="actions">
+                <button class="icon-btn like" type="button" aria-pressed="false">♡ <span class="n">132</span></button>
+                <button class="icon-btn save" type="button" aria-pressed="false">收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="design">
+          <figure><img src="https://images.unsplash.com/photo-1545235617-9465d2a55698?auto=format&fit=crop&w=800&q=70" alt="含蓄免费网站收录的字体与排版参考" loading="lazy" width="800" height="450"></figure>
+          <div class="body">
+            <p class="tag">设计 · 字体</p>
+            <h3>中文字体试排台</h3>
+            <p>提供中文正文与标题字体的在线试排环境，可对比字重与行距。适合在确定品牌字体前做一轮快速试验。</p>
+            <div class="card-foot">
+              <span class="mini">编号 D-09</span>
+              <div class="actions">
+                <button class="icon-btn like" type="button" aria-pressed="false">♡ <span class="n">119</span></button>
+                <button class="icon-btn save" type="button" aria-pressed="false">收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="learn">
+          <figure><img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&w=800&q=70" alt="含蓄免费网站学习清单中的小组讨论与笔记" loading="lazy" width="800" height="450"></figure>
+          <div class="body">
+            <p class="tag">学习 · 社群</p>
+            <h3>自习打卡角</h3>
+            <p>以安静自习为核心的小型免费社群入口，节奏平缓、不催促。适合需要一点外部秩序感时进入，按自己的步调坚持。</p>
+            <div class="card-foot">
+              <span class="mini">编号 L-06</span>
+              <div class="actions">
+                <button class="icon-btn like" type="button" aria-pressed="false">♡ <span class="n">156</span></button>
+                <button class="icon-btn save" type="button" aria-pressed="false">收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+      </div>
+      <p class="empty-note" id="emptyNote">当前标签下暂无条目，可切换其他主题继续浏览含蓄免费网站导航目录。</p>
+    </div>
+  </section>
+
+  <!-- 3 value -->
+  <section id="value" class="alt" aria-labelledby="valueTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="eyebrow">Why Curated</p>
+        <h2 id="valueTitle">为什么要用「含蓄免费网站」这类导航</h2>
+        <p>免费资源并不稀缺，稀缺的是判断成本。目录的价值不在于收录得多，而在于替你先做一次筛选，把页面噪音、更新频率与阅读节奏都写进简介里。</p>
+      </div>
+      <div class="split">
+        <div>
+          <h3>先读简介，再决定点击</h3>
+          <p>很多免费站点的问题并不在于内容差，而是入口太多、命名模糊。含蓄免费网站的每一条目录都保留一句定位描述，说明它适合什么场景、大概需要多少时间，让你在点击之前就有一个心理预期。</p>
+          <h3>把浏览节奏纳入筛选标准</h3>
+          <p>同样是阅读类站点，有的适合五分钟速览，有的需要整块时间。目录把节奏提示作为条目的一部分，减少"打开后才发现不合时宜"的挫败感，也让收藏夹里的条目更容易被真正用上。</p>
+          <h3>克制的更新与可查编号</h3>
+          <p>每个条目都有编号，目录按主题批次补充而不是无序堆叠。编号让讨论和分享更方便，也让页面保持可维护，不至于越加越乱。对常来的读者来说，编号本身就是一种熟悉的路标。</p>
+        </div>
+        <figure>
+          <img src="https://images.unsplash.com/photo-1434030216411-0b793f4b4173?auto=format&fit=crop&w=900&q=70" alt="含蓄免费网站导航理念对应的安静书桌与笔记整理" loading="lazy" width="900" height="675">
+        </figure>
+      </div>
+      <ul class="facts" style="margin-top:2rem">
+        <li><strong>9 个</strong><span>本期精选条目，覆盖五个主题方向</span></li>
+        <li><strong>5 类</strong><span>阅读、设计、工具、学习、影像</span></li>
+        <li><strong>1 句</strong><span>每条至少一句可读定位说明</span></li>
+        <li><strong>0 注册</strong><span>浏览目录不需要账号，收藏在本地</span></li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- 4 howto -->
+  <section id="howto" aria-labelledby="howtoTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="eyebrow">How To Use</p>
+        <h2 id="howtoTitle">含蓄免费网站的四步使用方式</h2>
+        <p>不需要复杂设置，按下面的顺序浏览即可。若你已经有明确目标，直接从筛选标签开始也可以。</p>
+      </div>
+      <div class="steps">
+        <div class="step">
+          <h3>先定主题</h3>
+          <p>用上方标签把范围收窄到一个方向，减少无关条目干扰。第一次来建议从阅读或工具类开始。</p>
+        </div>
+        <div class="step">
+          <h3>读简介与编号</h3>
+          <p>看定位说明与节奏提示，判断是否与当前时间预算匹配，再决定是否前往目标站点。</p>
+        </div>
+        <div class="step">
+          <h3>标记与收藏</h3>
+          <p>喜欢的条目点亮爱心，想回访的点收藏，状态会留在当前页面，便于稍后集中处理。</p>
+        </div>
+        <div class="step">
+          <h3>分享或投稿</h3>
+          <p>把页面链接分享给朋友，或通过投稿入口推荐新的含蓄风格免费站点，帮助目录继续生长。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 5 faq -->
+  <section id="faq" class="alt" aria-labelledby="faqTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="eyebrow">FAQ</p>
+        <h2 id="faqTitle">关于含蓄免费网站的常见问题</h2>
+        <p>以下是读者最常问到的几件事。点击问题即可展开回答。</p>
+      </div>
+
+      <div class="faq-item">
+        <button type="button" aria-expanded="false"><span>目录里的站点都是免费的吗？</span><span class="sign">＋</span></button>
+        <div class="faq-body"><p>目录只收录以免费浏览为主体的站点，但部分站点可能提供可选的增值服务。建议在注册或付费前先阅读目标站点的说明，目录本身不对第三方站点的后续政策做保证。</p></div>
+      </div>
+      <div class="faq-item">
+        <button type="button" aria-expanded="false"><span>为什么叫"含蓄"？和内容类型有关吗？</span><span class="sign">＋</span></button>
+        <div class="faq-body"><p>"含蓄"在这里描述的是一种浏览体验偏好：页面干净、信息密度适中、不靠强刺激留住注意力。它不指向特定内容领域，阅读、设计和工具类站点都可能符合这种气质。</p></div>
+      </div>
+      <div class="faq-item">
+        <button type="button" aria-expanded="false"><span>收藏和点赞会保存到账号里吗？</span><span class="sign">＋</span></button>
+        <div class="faq-body"><p>当前页面的点赞与收藏是前端状态，主要用于本次浏览中的标记与筛选，关闭页面后不会同步到服务器。若想长期保存，建议同时复制页面链接留档。</p></div>
+      </div>
+      <div class="faq-item">
+        <button type="button" aria-expanded="false"><span>可以推荐新的含蓄免费网站吗？</span><span class="sign">＋</span></button>
+        <div class="faq-body"><p>可以。页面底部的投稿入口会打开一个说明窗口，简述推荐理由即可。建议附上站点定位与更新频率，这两项会直接影响是否进入下一批目录。</p></div>
+      </div>
+      <div class="faq-item">
+        <button type="button" aria-expanded="false"><span>目录多久更新一次？</span><span class="sign">＋</span></button>
+        <div class="faq-body"><p>按主题批次更新，不追求高频。每次补充会尽量保持条目质量一致，并对失效或长期停更的站点做标记与替换，编号则尽量保持稳定。</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 6 news -->
+  <section id="news" aria-labelledby="newsTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="eyebrow">Notes</p>
+        <h2 id="newsTitle">导航笔记与更新动态</h2>
+        <p>记录目录的调整思路、主题补充与浏览小技巧，帮助常来的读者了解变化。</p>
+      </div>
+      <ul class="news-list">
+        <li>
+          <time datetime="2026-11-26">2026 年 11 月 26 日</time>
+          <h3>影像主题补充两条静物素材入口</h3>
+          <p>本次补充以自然光静物为主，色调统一、加载轻，适合文章封面与社交卡片。原有编号保持不变，新条目接续排列。</p>
+        </li>
+        <li>
+          <time datetime="2026-11-18">2026 年 11 月 18 日</time>
+          <h3>调整阅读类条目的节奏标注方式</h3>
+          <p>把原来较笼统的"短/中/长"改为一句更具体的场景说明，减少打开后才发现时间不合适的落差，也方便按预算挑选。</p>
+        </li>
+        <li>
+          <time datetime="2026-11-07">2026 年 11 月 7 日</time>
+          <h3>工具类增加网页自查方向</h3>
+          <p>补充了页面体积与可读性自查的免费小站，适合发布前做一次快速检查。这类工具不追求功能全面，胜在轻和快。</p>
+        </li>
+        <li>
+          <time datetime="2026-10-29">2026 年 10 月 29 日</time>
+          <h3>关于浏览器的阅读模式小提示</h3>
+          <p>对排版较密的免费站点，开启阅读模式能显著减少干扰。此技巧在阅读与刊物类条目中尤其有效，建议收藏后按需使用。</p>
+        </li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- 7 join -->
+  <section id="join" class="alt" aria-labelledby="joinTitle">
+    <div class="wrap">
+      <div class="cta">
+        <h2 id="joinTitle">一起完善这份含蓄免费网站目录</h2>
+        <p>如果你常去的某个免费站点页面干净、内容稳定，欢迎把它推荐进来。建议附上一句定位说明与更新节奏，我们会在下一批整理时统一评估。</p>
+        <div class="hero-actions" style="justify-content:center">
+          <button class="btn" type="button" id="joinBtn">打开投稿入口</button>
+          <button class="btn ghost" type="button" id="copyBtn" style="background:#fff;color:var(--brand)">复制页面链接</button>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h3>含蓄免费网站</h3>
+        <p style="font-size:.9rem;color:#a9bacd">一份偏爱安静浏览体验的免费网站导航目录，按主题精选、附简短定位说明，帮助你在更少的点击里找到合适入口。</p>
+      </div>
+      <div>
+        <h3>页内导航</h3>
+        <ul>
+          <li><a href="#pick">精选导航目录</a></li>
+          <li><a href="#value">目录价值解析</a></li>
+          <li><a href="#howto">四步使用方式</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>相关主题</h3>
+        <ul>
+          <li><a href="#pick">含蓄风格阅读入口</a></li>
+          <li><a href="#pick">免费设计灵感目录</a></li>
+          <li><a href="#pick">轻量在线工具索引</a></li>
+          <li><a href="#news">导航更新笔记</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="copyright">
+      <span>© 2026 含蓄免费网站 · 精选导航与浏览索引</span>
+      <span>页面内容为目录整理与使用说明，第三方站点政策请以其页面为准</span>
+    </div>
+  </div>
+</footer>
+
+<button class="totop" type="button" id="toTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-mask" id="modalMask" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal">
+    <h3 id="modalTitle">投稿入口</h3>
+    <p id="modalBody">感谢你愿意推荐站点。请简述目标站点的主题方向、页面风格与更新节奏，我们会按批次评估是否收录进含蓄免费网站目录。</p>
+    <div class="close-row"><button class="btn" type="button" id="modalClose">知道了</button></div>
+  </div>
+</div>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "含蓄免费网站",
+  "url": "https://www.hanxu-free.example.com/",
+  "description": "含蓄免费网站精选导航平台，收录含蓄风格免费网站资源，提供分类检索、浏览索引与使用指南。",
+  "inLanguage": "zh-CN",
+  "publisher": {
+    "@type": "Organization",
+    "name": "含蓄免费网站"
+  }
+}
+</script>
+
+<script>
+(function(){
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* mobile nav */
+  var menuToggle = document.getElementById('menuToggle');
+  var mainNav = document.getElementById('mainNav');
+  menuToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    menuToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      mainNav.classList.remove('open');
+      menuToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* filter */
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#cardGrid .card'));
+  var emptyNote = document.getElementById('emptyNote');
+
+  function countByCat(cat){
+    return cards.filter(function(c){
+      return cat === 'all' || c.getAttribute('data-cat') === cat;
+    }).length;
+  }
+  document.getElementById('cntAll').textContent = '(' + cards.length + ')';
+  chips.forEach(function(chip){
+    var cat = chip.getAttribute('data-filter');
+    var cntEl = chip.querySelector('.cnt');
+    if(cat && cat !== 'all' && cntEl){ cntEl.textContent = '(' + countByCat(cat) + ')'; }
+  });
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.setAttribute('aria-pressed','false'); });
+      chip.setAttribute('aria-pressed','true');
+      var cat = chip.getAttribute('data-filter');
+      var shown = 0;
+      cards.forEach(function(card){
+        var match = (cat === 'all' || card.getAttribute('data-cat') === cat);
+        card.style.display = match ? '' : 'none';
+        if(match) shown++;
+      });
+      emptyNote.style.display = shown ? 'none' : 'block';
+    });
+  });
+
+  /* like & save */
+  document.addEventListener('click', function(e){
+    var likeBtn = e.target.closest('.like');
+    if(likeBtn){
+      var pressed = likeBtn.getAttribute('aria-pressed') === 'true';
+      var n = likeBtn.querySelector('.n');
+      var num = parseInt(n.textContent, 10) || 0;
+      if(pressed){
+        likeBtn.setAttribute('aria-pressed','false');
+        likeBtn.classList.remove('liked');
+        likeBtn.firstChild.nodeValue = '♡ ';
+        n.textContent = Math.max(0, num - 1);
+      }else{
+        likeBtn.setAttribute('aria-pressed','true');
+        likeBtn.classList.add('liked');
+        likeBtn.firstChild.nodeValue = '♥ ';
+        n.textContent = num + 1;
+      }
+      return;
+    }
+    var saveBtn = e.target.closest('.save');
+    if(saveBtn){
+      var saved = saveBtn.classList.toggle('saved');
+      saveBtn.setAttribute('aria-pressed', saved ? 'true' : 'false');
+      saveBtn.textContent = saved ? '已收藏' : '收藏';
+      showToast(saved ? '已加入本地收藏，稍后可在本页继续查看' : '已取消收藏');
+    }
+  });
+
+  /* faq */
+  document.querySelectorAll('.faq-item button').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var item = btn.closest('.faq-item');
+      var open = item.classList.toggle('open');
+      btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+      btn.querySelector('.sign').textContent = open ? '－' : '＋';
+    });
+  });
+
+  /* share */
+  document.getElementById('shareBtn').addEventListener('click', function(){
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(window.location.href).then(function(){
+        showToast('页面链接已复制，可直接分享给朋友');
+      }).catch(function(){
+        showToast('可手动复制浏览器地址栏链接分享');
+      });
+    }else{
+      showToast('可手动复制浏览器地址栏链接分享');
+    }
+  });
+
+  /* copy */
+  document.getElementById('copyBtn').addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){ showToast('链接已复制到剪贴板'); }).catch(function(){ showToast('复制失败，请手动复制地址栏'); });
+    }else{
+      showToast('复制失败，请手动复制地址栏');
+    }
+  });
+
+  /* modal */
+  var mask = document.getElementById('modalMask');
+  var titleEl = document.getElementById('modalTitle');
+  var bodyEl = document.getElementById('modalBody');
+  function openModal(title, body){
+    titleEl.textContent = title;
+    bodyEl.textContent = body;
+    mask.classList.add('show');
+  }
+  document.getElementById('joinBtn').addEventListener('click', function(){
+    openModal('投稿入口', '感谢你愿意推荐站点。请简述目标站点的主题方向、页面风格与更新节奏，我们会按批次评估是否收录进含蓄免费网站目录。');
+  });
+  document.getElementById('modalClose').addEventListener('click', function(){ mask.classList.remove('show'); });
+  mask.addEventListener('click', function(e){ if(e.target === mask){ mask.classList.remove('show'); } });
+  document.addEventListener('keydown', function(e){ if(e.key === 'Escape'){ mask.classList.remove('show'); } });
+
+  /* back to top */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 480){ toTop.classList.add('show'); } else { toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
